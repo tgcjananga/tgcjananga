@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Chamuditha Jananga
 
-### 🚀 SRE Intern @ WSO2 | DevOps | Cloud | Kubernetes
+### 🚀 Kubernetes & Linux Enthusiast | Go Developer | DevOps Engineer
 
-Final-year Computer Engineering undergraduate at the **University of Peradeniya**, passionate about Software Engineering, Cloud Infrastructure, Distributed Systems, and Machine Learning. Currently a **Site Reliability Engineering Intern at WSO2**, building the **Open Cloud Datacenter Database-as-a-Service (DBaaS)** platform with Go, Kubernetes Operators, and KubeVirt.
+Software Engineer – Cloud Platform at **Ascension IT**, developing the **Ascension Cloud Platform (ACP)** and working on the Ascension OpenStack and KubeVirt distributions. I also implement and maintain OpenStack and Kubernetes environments and provide Level 3 and Level 4 customer support. Former **SRE Intern at Choreo Labs (WSO2)** and Computer Engineering graduate of the **University of Peradeniya**.
 
 ---
 
